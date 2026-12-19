@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "colorgone",
+	"version": "${version}",
+	"name": "Color Gone",
+	"description": "ทุกๆ รอบ สุ่มสี แล้วบล็อกที่ไม่ใช่สีนั้นจะหายไปใน 10 วินาที — ต้องยืนบนบล็อกสีนั้นให้ได้!",
+	"authors": [],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.colorgone.ColorGoneMod"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
